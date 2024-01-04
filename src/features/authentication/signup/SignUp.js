@@ -8,7 +8,7 @@ const SignUp = ()=>{
                     <form className="align-self-center p-5 bg-light rounded shadow" >
                         <h2 className="text-center">SignUp</h2>
 
-                        <Link to={"/"} className="link-success link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover text-center"><p className="mt-4"> Already have an account ?</p></Link>
+                        <Link to={"/login"} className="link-success link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover text-center"><p className="mt-4"> Already have an account ?</p></Link>
 
                         <div className="mb-3">
                             <label for="exampleInputUserName1" className="form-label">User Name</label>
