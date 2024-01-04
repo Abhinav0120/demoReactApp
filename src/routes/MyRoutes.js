@@ -3,12 +3,14 @@ import Login from "../features/authentication/login/Login";
 import ForgotPassword from "../features/authentication/forgotPasswod/ForgotPassword";
 import SignUp from "../features/authentication/signup/SignUp";
 import Home from "../features/home/Home";
-import Nav from "../features/home/Nav";
+// import Nav from "../features/home/Nav";
+import ProtectedRoutes from "./ProtectedRoutes";
+
 const browserRouter = createBrowserRouter([
 
     {
         path: "/",
-        element: <Nav />,
+        element: <ProtectedRoutes />,
         children:[
             {
                 index: true,
