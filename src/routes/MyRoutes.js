@@ -3,8 +3,11 @@ import Login from "../features/authentication/login/Login";
 import ForgotPassword from "../features/authentication/forgotPasswod/ForgotPassword";
 import SignUp from "../features/authentication/signup/SignUp";
 import Home from "../features/home/Home";
+import Features from "../features/sampleFeatures/Features";
+import Pricing from "../features/sampleFeatures/Pricing";
 // import Nav from "../features/home/Nav";
 import ProtectedRoutes from "./ProtectedRoutes";
+import PublicRoute from "./PublicRoute";
 
 const browserRouter = createBrowserRouter([
 
@@ -13,24 +16,39 @@ const browserRouter = createBrowserRouter([
         element: <ProtectedRoutes />,
         children:[
             {
-                index: true,
+                index: true,    
                 element: <Home />
+            },
+            {
+                path: "/features",
+                element: <Features />
+            },
+            {
+                path: "/Pricing",
+                element: <Pricing />
             }
         ]
     },
     {
-        path: "/login",
-        element: <Login />,
+        path: "/auth/login",
+        element: <PublicRoute />,
+        children:[
+            {
+                index: true,
+                element: <Login />,
+            },
+            {
+                path: "forgot-password",
+                element: <ForgotPassword />
+            },
+            {
+                path: "sign-up",
+                element: <SignUp />
+        
+            }
+        ]
     },
-    {
-        path: "/forgot-password",
-        element: <ForgotPassword />
-    },
-    {
-        path: "/sign-up",
-        element: <SignUp />
-
-    }
+    
 ])
 
 const MyRoutes = ()=>{

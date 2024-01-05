@@ -5,28 +5,24 @@ const users = [
       username: 'user1',
       emailaddress: 'user1@gmail.com',
       password: 'password1',
-      displayName: 'User One',
     },
     {
       id: 2,
       username: 'user2',
       emailaddress: 'user2@gmail.com',
       password: 'password2',
-      displayName: 'User Two',
     },
     {
       id: 3,
       username: 'user3',
       emailaddress: 'user3@gmail.com',
       password: 'password3',
-      displayName: 'User Three',
     },
     {
       id: 4,
       username: 'user4',
       emailaddress: 'user4@gmail.com',
       password: 'password4',
-      displayName: 'User Four',
     },
   ];
   
