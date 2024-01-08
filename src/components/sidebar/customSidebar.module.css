@@ -1,0 +1,109 @@
+.sidebar {
+    z-index: 5;
+    height: 100%;
+    width: 300px;
+    /* background-color: rgb(231 211 58 / 28%); */
+    background-color: #fff;
+
+    transition: ease-in-out 0.1s;
+    /* position: absolute; */
+    /* left: 0px; */
+    box-shadow: 2px 5px 5px 1px #2c110221;
+}
+
+.navList{   
+    padding: 0px;
+    list-style: none;
+}
+
+.navLink {
+    text-decoration: none;
+    color: #50030394;
+    /* margin-left: 10px; */
+    transition: ease-in-out 0.1s;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    border-radius: 30px;
+}
+
+.navLink:hover {
+    background-color: #ff2c2c12;
+}
+
+.navLink span{
+    margin-left: 10px;
+}
+
+.activeNavLink span{
+    margin-left: 10px;
+}
+
+.navItem {
+    margin: 10px;
+}
+
+.activeNavLink {
+    text-decoration: none;
+    color: #500303;
+    margin-left: 10px;
+    transition: ease-in-out 0.5s;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    background-color: #ff131329;
+    border-radius: 30px;
+    padding: 8px;
+
+}
+
+#sideBarTop {
+    display: flex;
+    width: 70%;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: #ff54004f;
+    border-radius: 15px;
+    margin: 10px
+}
+
+#sideBarTop p {
+    color: #7d0000;
+    font-weight: 500;
+    font-size: 1.3rem;
+    margin: 0px;
+}
+
+.closeBtn {
+    width: 2rem;
+    height: 2rem;
+}
+
+.mSideBar{
+    z-index: 5;
+    height: 100%;
+    width: 300px;
+    position: relative;
+    left: 0px;
+    /* background-color: rgb(231 211 58 / 28%); */
+    background-color: #fff;
+    transition: ease-in-out 0.2s;
+    box-shadow: 2px 5px 5px 1px #2c110221;
+
+}
+
+@media screen and (max-width: 992px) {
+    .sidebar {
+        /* height: 100%; */
+        /* overflow: hidden;
+        width: 0px; */
+        position: absolute;
+        left: -300px;
+    }
+
+    .mSideBar{
+        position: absolute;
+    }
+}
+

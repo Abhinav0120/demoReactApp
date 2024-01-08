@@ -1,0 +1,42 @@
+.navMystyle{
+    z-index: 4;
+    /* background-color: rgb(231 211 58 / 28%); */
+    /* box-shadow: 2px 7px 5px 1px #2c110221; */
+    background-color: #fff;
+
+}
+
+.navbarBrand{
+    /* padding-top: var(--bs-navbar-brand-padding-y);
+    padding-bottom: var(--bs-navbar-brand-padding-y);
+    margin-right: var(--bs-navbar-brand-margin-end); */
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: rgb(59 1 1 / 78%);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.btnWrapper{
+    margin-left: 10px;
+    margin-right: 10px;
+    display: none;
+}
+
+.closeBtn {
+    width: 2rem;
+    height: 2rem;
+}
+
+.openBtn{
+    width: 1.8rem;
+    height: 1.8rem;
+    background-color: rgb(228, 241, 241);
+    border-radius: 50px;
+}
+
+@media screen and (max-width: 992px) {
+    .btnWrapper{
+        display: block;
+    }
+}

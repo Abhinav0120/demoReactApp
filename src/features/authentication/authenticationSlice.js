@@ -9,7 +9,7 @@ const initialState = {
   currentUser: localUser? JSON.parse(localUser) : null,
 };
 
-export const loginUserAsync = createAsyncThunk(
+export const loginUserAsync = createAsyncThunk( 
   "authentication/loginUserAsync",
   async (arg) => {
     const { userDetails, navigate} = arg;
