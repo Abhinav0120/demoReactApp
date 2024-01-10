@@ -1,6 +1,10 @@
+    import PageLayout from "../../components/pageLayout/PageLayout";
+    
     const Pricing = ()=>{
         return(<>
-            <h1> Pricing Page</h1>
+            <PageLayout>
+                <h1>pricing</h1>
+            </PageLayout>
         </>)
     }
 

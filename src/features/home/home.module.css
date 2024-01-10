@@ -1,8 +1,0 @@
-.homeContainer{
-    background-color: white;
-    margin: 20px 20px 0px 20px;
-    flex-grow: 1;
-    border-radius: 15px;
-    height: 95%;
-    overflow-y: scroll;
-}

@@ -1,0 +1,18 @@
+.pageLayoutContainer{
+    background-color: white;
+    margin: 20px 20px 0px 20px;
+    flex-grow: 1;
+    border-radius: 15px;
+    height: 95%;
+    overflow-y: scroll;
+    /* Hide scrollbar for IE, Edge and Firefox */ 
+    -ms-overflow-style: none;  /*IE and Edge*/
+     scrollbar-width: none;  /* Firefoxm */
+     padding: 20px;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.pageLayoutContainer::-webkit-scrollbar {
+    display: none;
+  }
+  

@@ -1,7 +1,10 @@
+import PageLayout from "../../components/pageLayout/PageLayout";
 const Features = ()=>{
     return(
         <>
-            <h1>Features page</h1>
+            <PageLayout> 
+                <h1> Features </h1>
+            </PageLayout>
         </>
     )
 }
