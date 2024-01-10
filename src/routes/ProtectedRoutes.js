@@ -1,7 +1,11 @@
-import React from "react";
+import React, { useEffect } from "react";
 import Nav from "../components/nav/Nav";
 
 import { Navigate, Outlet } from "react-router-dom";
+import { useDispatch, useSelector } from "react-redux";
+// import { usersApiSelector } from "../features/home/usersApiSlice";
+import { authenticationSelector,authenticationTokenSelector, getCurrentAuthUserAsync } from "../features/authentication/authenticationSlice";
+
 
 // import SideBar from "../features/home/Sidebar";
 
@@ -10,18 +14,21 @@ import AppLayout from "../components/appLayout/AppLayout";
 
 const ProtectedRoutes = () => {
 	// TODO: Use authentication token
-	const currentUser = JSON.parse(localStorage.getItem("user"));
-	console.log(currentUser)
+	const dispatch = useDispatch();
+	// const currentUser = JSON.parse(localStorage.getItem("user"));
+	const currentUser = useSelector(authenticationSelector);
+	// console.log(currentUser)
+	// console.log(token);
 
-	return currentUser ? <> 
-							{/* <Nav />  
-							<div style={{height: "92%", display: "flex"}}>
-									<CustomSideBar />
-									<Outlet /> 
-								
-							</div> */}
+	const token = localStorage.getItem("token") || null;
+	console.log("Protected",currentUser);
+	useEffect(()=>{
+		if(!currentUser) dispatch(getCurrentAuthUserAsync(token));
+	},[])
+	
+	return token ? <> 
 							
-							<AppLayout/>
+							<AppLayout/>	
 								
 							</> : <Navigate to="/auth/login"  replace />;
 };

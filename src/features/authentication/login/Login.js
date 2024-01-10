@@ -37,7 +37,7 @@ const Login = ()=>{
 
                     <div className="mb-3">
                         <label for="exampleInputEmail1" className="form-label">Email address</label>
-                        <input  type="email" className="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" value={userDetails.email}
+                        <input  type="text" className="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" value={userDetails.email}
                                 onChange={(e)=> setUser({email: e.target.value, password: userDetails.password})}/>
                         <div id="emailHelp" className="form-text">We'll never share your email with anyone else.</div>
                     </div>
