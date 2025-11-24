@@ -1,10 +1,13 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
+
 import Login from "../features/authentication/login/Login";
 import ForgotPassword from "../features/authentication/forgotPasswod/ForgotPassword";
 import SignUp from "../features/authentication/signup/SignUp";
+
 import Home from "../features/home/Home";
 import Features from "../features/sampleFeatures/Features";
 import Pricing from "../features/sampleFeatures/Pricing";
+import Products from "../features/products/Products";
 // import Nav from "../features/home/Nav";
 import ProtectedRoutes from "./ProtectedRoutes";
 import PublicRoute from "./PublicRoute";
@@ -26,6 +29,10 @@ const browserRouter = createBrowserRouter([
             {
                 path: "/Pricing",
                 element: <Pricing />
+            },
+            {
+                path: "/Products",
+                element: <Products/>
             }
         ]
     },
@@ -41,7 +48,7 @@ const browserRouter = createBrowserRouter([
                 path: "forgot-password",
                 element: <ForgotPassword />
             },
-            {
+            {   
                 path: "sign-up",
                 element: <SignUp />
         

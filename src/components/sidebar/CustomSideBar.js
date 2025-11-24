@@ -4,6 +4,7 @@ import { AiFillHome } from "react-icons/ai";
 import { LuTableProperties } from "react-icons/lu";
 import { HiMiniCurrencyDollar } from "react-icons/hi2";
 import { TbCloudSearch } from "react-icons/tb";
+import { FaProductHunt } from "react-icons/fa";
 
 const CustomSideBar = ({ mSideBar }) => {
     return (<>
@@ -34,6 +35,15 @@ const CustomSideBar = ({ mSideBar }) => {
                         <HiMiniCurrencyDollar />
                         <span>
                             Pricing
+                        </span>
+                    </NavLink>
+                </li>
+                <li className={styles.navItem}>
+                    <NavLink to="/Products" className={({ isActive, isPending }) =>
+                        isPending ? `${styles.navLink}` : isActive ? `${styles.activeNavLink}` : `${styles.navLink}`} href="#">
+                        <FaProductHunt />
+                        <span>
+                            Products
                         </span>
                     </NavLink>
                 </li>

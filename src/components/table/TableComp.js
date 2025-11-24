@@ -1,24 +1,22 @@
 import { Table, Button } from "reactstrap"
 
-const TableComp = ({users, toggle, handleDelete }) => {
+const TableComp = ({data, toggle, handleDelete ,isproduct}) => {
+    // console.log('iaa',isproduct);
     return (<>
         <Table >
             <thead>
                 <tr>
                     <th>
-                        Users Data
+                     { isproduct ? " product Data" : "User Data"}
                     </th>
                     <th>
-                        User Name
-                    </th>
-                    {/* <th>
-                                Full Name
-                            </th> */}
-                    <th>
-                        Phone
+                     { isproduct? "Product Name": "User Name"}   
                     </th>
                     <th>
-                        Email
+                       {isproduct? "Price": "Phone"} 
+                    </th>
+                    <th>
+                        {isproduct? "Category":"Email"}
                     </th>
                     <th>
                         Edit
@@ -30,23 +28,23 @@ const TableComp = ({users, toggle, handleDelete }) => {
             </thead>
             <tbody>
 
-                {users?.map((user, id) => {
+                {data?.map((user, id) => {
                     return (
                         <tr key={user.id}>
                             <th scope="row">
                                 {user.id}
                             </th>
                             <td>
-                                {user.username}
+                                {user.username || user.title}
                             </td>
                             {/* <td>
                                         {user.name}
                                     </td> */}
                             <td>
-                                {user.phone}
+                                {user.phone || `${user.price}$`}
                             </td>
                             <td>
-                                {user.email}
+                                {user.email || user.category || "Product"}
                             </td>
 
                             <td >

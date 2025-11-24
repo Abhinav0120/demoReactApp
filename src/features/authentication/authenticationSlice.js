@@ -5,8 +5,6 @@ import axios from "axios";
 
 // localStorage.setItem("users", JSON.stringify(users));
 const users = JSON.parse(localStorage.getItem("users"));
-const localUser = localStorage.getItem("user");
-const token = localStorage.getItem("token");
 const initialState = {
   currentUser: null,
 };
